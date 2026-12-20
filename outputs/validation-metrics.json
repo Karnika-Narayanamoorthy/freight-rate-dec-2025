@@ -1,0 +1,21 @@
+{
+  "cutoff_date": "2025-05-31",
+  "n_train": 23864,
+  "n_val": 23796,
+  "rmse_rate": 182.16515854588886,
+  "mae_rate": 73.64205814866092,
+  "rmse_rpm": 0.15005444071738186,
+  "best_iteration": 120,
+  "objective": "huber",
+  "features": [
+    "pickup",
+    "delivery",
+    "distance",
+    "equipment",
+    "weight",
+    "weight_per_mile",
+    "dow",
+    "dom",
+    "doy"
+  ]
+}

@@ -1,0 +1,4 @@
+column,issue,row_count
+weight,missing or non-numeric,300
+weight,zero or negative,292
+posted_rate,outside 1.5×IQR fences (review; not automatically an error),260

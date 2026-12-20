@@ -1,0 +1,12 @@
+{
+  "input_rows": 48000,
+  "rows_after_cleaning": 47660,
+  "negative_weights_fixed": 292,
+  "missing_weight_imputed": 300,
+  "missing_market_index_imputed": 374,
+  "rate_outliers_dropped": 340,
+  "rate_per_mile_threshold": 4.0,
+  "rate_per_mile_p1_after": 1.6730817625110077,
+  "rate_per_mile_p99_after": 2.985698480071632,
+  "coordinate_rows_flagged": 0
+}

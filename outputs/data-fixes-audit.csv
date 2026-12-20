@@ -1,0 +1,1307 @@
+load_id,field,original,corrected,rule,reason
+TR-000069,weight,-36559.0,36559.0,abs(),sign-flip entry error; abs() applied
+TR-000205,weight,-26670.0,26670.0,abs(),sign-flip entry error; abs() applied
+TR-000207,weight,-20003.0,20003.0,abs(),sign-flip entry error; abs() applied
+TR-000226,weight,-23981.0,23981.0,abs(),sign-flip entry error; abs() applied
+TR-000377,weight,-41397.0,41397.0,abs(),sign-flip entry error; abs() applied
+TR-000447,weight,-37215.0,37215.0,abs(),sign-flip entry error; abs() applied
+TR-000496,weight,-31214.0,31214.0,abs(),sign-flip entry error; abs() applied
+TR-000642,weight,-41023.0,41023.0,abs(),sign-flip entry error; abs() applied
+TR-000807,weight,-28320.0,28320.0,abs(),sign-flip entry error; abs() applied
+TR-001094,weight,-25153.0,25153.0,abs(),sign-flip entry error; abs() applied
+TR-001348,weight,-25569.0,25569.0,abs(),sign-flip entry error; abs() applied
+TR-001351,weight,-33033.0,33033.0,abs(),sign-flip entry error; abs() applied
+TR-001530,weight,-31309.0,31309.0,abs(),sign-flip entry error; abs() applied
+TR-001619,weight,-39700.0,39700.0,abs(),sign-flip entry error; abs() applied
+TR-001688,weight,-21304.0,21304.0,abs(),sign-flip entry error; abs() applied
+TR-001717,weight,-19389.0,19389.0,abs(),sign-flip entry error; abs() applied
+TR-001836,weight,-43143.0,43143.0,abs(),sign-flip entry error; abs() applied
+TR-001897,weight,-35820.0,35820.0,abs(),sign-flip entry error; abs() applied
+TR-001929,weight,-31266.0,31266.0,abs(),sign-flip entry error; abs() applied
+TR-001940,weight,-34419.0,34419.0,abs(),sign-flip entry error; abs() applied
+TR-002263,weight,-35662.0,35662.0,abs(),sign-flip entry error; abs() applied
+TR-002288,weight,-21912.0,21912.0,abs(),sign-flip entry error; abs() applied
+TR-003149,weight,-26774.0,26774.0,abs(),sign-flip entry error; abs() applied
+TR-003208,weight,-23219.0,23219.0,abs(),sign-flip entry error; abs() applied
+TR-003345,weight,-30966.0,30966.0,abs(),sign-flip entry error; abs() applied
+TR-003464,weight,-35975.0,35975.0,abs(),sign-flip entry error; abs() applied
+TR-003585,weight,-33623.0,33623.0,abs(),sign-flip entry error; abs() applied
+TR-003626,weight,-26389.0,26389.0,abs(),sign-flip entry error; abs() applied
+TR-004369,weight,-38269.0,38269.0,abs(),sign-flip entry error; abs() applied
+TR-004701,weight,-32186.0,32186.0,abs(),sign-flip entry error; abs() applied
+TR-004779,weight,-37920.0,37920.0,abs(),sign-flip entry error; abs() applied
+TR-004941,weight,-37415.0,37415.0,abs(),sign-flip entry error; abs() applied
+TR-005035,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-005116,weight,-29509.0,29509.0,abs(),sign-flip entry error; abs() applied
+TR-005153,weight,-35486.0,35486.0,abs(),sign-flip entry error; abs() applied
+TR-005237,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-005665,weight,-31737.0,31737.0,abs(),sign-flip entry error; abs() applied
+TR-005764,weight,-13852.0,13852.0,abs(),sign-flip entry error; abs() applied
+TR-006081,weight,-43727.0,43727.0,abs(),sign-flip entry error; abs() applied
+TR-006231,weight,-38350.0,38350.0,abs(),sign-flip entry error; abs() applied
+TR-006354,weight,-33622.0,33622.0,abs(),sign-flip entry error; abs() applied
+TR-006356,weight,-34854.0,34854.0,abs(),sign-flip entry error; abs() applied
+TR-006485,weight,-11574.0,11574.0,abs(),sign-flip entry error; abs() applied
+TR-006530,weight,-46334.0,46334.0,abs(),sign-flip entry error; abs() applied
+TR-006982,weight,-22094.0,22094.0,abs(),sign-flip entry error; abs() applied
+TR-007001,weight,-33443.0,33443.0,abs(),sign-flip entry error; abs() applied
+TR-007121,weight,-36244.0,36244.0,abs(),sign-flip entry error; abs() applied
+TR-007124,weight,-43764.0,43764.0,abs(),sign-flip entry error; abs() applied
+TR-007176,weight,-33268.0,33268.0,abs(),sign-flip entry error; abs() applied
+TR-007407,weight,-22288.0,22288.0,abs(),sign-flip entry error; abs() applied
+TR-007988,weight,-46187.0,46187.0,abs(),sign-flip entry error; abs() applied
+TR-008072,weight,-44513.0,44513.0,abs(),sign-flip entry error; abs() applied
+TR-008171,weight,-33259.0,33259.0,abs(),sign-flip entry error; abs() applied
+TR-008223,weight,-17202.0,17202.0,abs(),sign-flip entry error; abs() applied
+TR-008385,weight,-45588.0,45588.0,abs(),sign-flip entry error; abs() applied
+TR-008669,weight,-40990.0,40990.0,abs(),sign-flip entry error; abs() applied
+TR-008680,weight,-38584.0,38584.0,abs(),sign-flip entry error; abs() applied
+TR-008746,weight,-29292.0,29292.0,abs(),sign-flip entry error; abs() applied
+TR-008833,weight,-17972.0,17972.0,abs(),sign-flip entry error; abs() applied
+TR-008922,weight,-39252.0,39252.0,abs(),sign-flip entry error; abs() applied
+TR-009115,weight,-27961.0,27961.0,abs(),sign-flip entry error; abs() applied
+TR-009295,weight,-14411.0,14411.0,abs(),sign-flip entry error; abs() applied
+TR-009373,weight,-34965.0,34965.0,abs(),sign-flip entry error; abs() applied
+TR-009791,weight,-27392.0,27392.0,abs(),sign-flip entry error; abs() applied
+TR-009815,weight,-29644.0,29644.0,abs(),sign-flip entry error; abs() applied
+TR-009943,weight,-34189.0,34189.0,abs(),sign-flip entry error; abs() applied
+TR-010235,weight,-32385.0,32385.0,abs(),sign-flip entry error; abs() applied
+TR-010371,weight,-37791.0,37791.0,abs(),sign-flip entry error; abs() applied
+TR-010376,weight,-37994.0,37994.0,abs(),sign-flip entry error; abs() applied
+TR-010397,weight,-30886.0,30886.0,abs(),sign-flip entry error; abs() applied
+TR-010481,weight,-45975.0,45975.0,abs(),sign-flip entry error; abs() applied
+TR-010484,weight,-38018.0,38018.0,abs(),sign-flip entry error; abs() applied
+TR-010557,weight,-31176.0,31176.0,abs(),sign-flip entry error; abs() applied
+TR-010616,weight,-26972.0,26972.0,abs(),sign-flip entry error; abs() applied
+TR-010632,weight,-32853.0,32853.0,abs(),sign-flip entry error; abs() applied
+TR-010652,weight,-36505.0,36505.0,abs(),sign-flip entry error; abs() applied
+TR-010785,weight,-28808.0,28808.0,abs(),sign-flip entry error; abs() applied
+TR-010951,weight,-25596.0,25596.0,abs(),sign-flip entry error; abs() applied
+TR-011682,weight,-17197.0,17197.0,abs(),sign-flip entry error; abs() applied
+TR-011858,weight,-29838.0,29838.0,abs(),sign-flip entry error; abs() applied
+TR-011875,weight,-27265.0,27265.0,abs(),sign-flip entry error; abs() applied
+TR-011899,weight,-40011.0,40011.0,abs(),sign-flip entry error; abs() applied
+TR-012100,weight,-22281.0,22281.0,abs(),sign-flip entry error; abs() applied
+TR-012125,weight,-20388.0,20388.0,abs(),sign-flip entry error; abs() applied
+TR-012146,weight,-26071.0,26071.0,abs(),sign-flip entry error; abs() applied
+TR-012266,weight,-25162.0,25162.0,abs(),sign-flip entry error; abs() applied
+TR-012267,weight,-18850.0,18850.0,abs(),sign-flip entry error; abs() applied
+TR-012290,weight,-34542.0,34542.0,abs(),sign-flip entry error; abs() applied
+TR-012400,weight,-43588.0,43588.0,abs(),sign-flip entry error; abs() applied
+TR-012592,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-012608,weight,-31553.0,31553.0,abs(),sign-flip entry error; abs() applied
+TR-012636,weight,-35664.0,35664.0,abs(),sign-flip entry error; abs() applied
+TR-012651,weight,-16229.0,16229.0,abs(),sign-flip entry error; abs() applied
+TR-012706,weight,-27099.0,27099.0,abs(),sign-flip entry error; abs() applied
+TR-012813,weight,-18229.0,18229.0,abs(),sign-flip entry error; abs() applied
+TR-012833,weight,-28855.0,28855.0,abs(),sign-flip entry error; abs() applied
+TR-013621,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-013755,weight,-30923.0,30923.0,abs(),sign-flip entry error; abs() applied
+TR-013940,weight,-32295.0,32295.0,abs(),sign-flip entry error; abs() applied
+TR-014070,weight,-39826.0,39826.0,abs(),sign-flip entry error; abs() applied
+TR-014144,weight,-22911.0,22911.0,abs(),sign-flip entry error; abs() applied
+TR-014563,weight,-45128.0,45128.0,abs(),sign-flip entry error; abs() applied
+TR-014699,weight,-25970.0,25970.0,abs(),sign-flip entry error; abs() applied
+TR-014792,weight,-41195.0,41195.0,abs(),sign-flip entry error; abs() applied
+TR-014819,weight,-29310.0,29310.0,abs(),sign-flip entry error; abs() applied
+TR-015043,weight,-31640.0,31640.0,abs(),sign-flip entry error; abs() applied
+TR-015341,weight,-29815.0,29815.0,abs(),sign-flip entry error; abs() applied
+TR-015464,weight,-39954.0,39954.0,abs(),sign-flip entry error; abs() applied
+TR-015898,weight,-22409.0,22409.0,abs(),sign-flip entry error; abs() applied
+TR-016046,weight,-34874.0,34874.0,abs(),sign-flip entry error; abs() applied
+TR-016400,weight,-36738.0,36738.0,abs(),sign-flip entry error; abs() applied
+TR-016642,weight,-33084.0,33084.0,abs(),sign-flip entry error; abs() applied
+TR-016661,weight,-29772.0,29772.0,abs(),sign-flip entry error; abs() applied
+TR-016758,weight,-19415.0,19415.0,abs(),sign-flip entry error; abs() applied
+TR-016797,weight,-21270.0,21270.0,abs(),sign-flip entry error; abs() applied
+TR-016824,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-017104,weight,-32834.0,32834.0,abs(),sign-flip entry error; abs() applied
+TR-017484,weight,-13119.0,13119.0,abs(),sign-flip entry error; abs() applied
+TR-018065,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-018271,weight,-36413.0,36413.0,abs(),sign-flip entry error; abs() applied
+TR-018273,weight,-31578.0,31578.0,abs(),sign-flip entry error; abs() applied
+TR-018410,weight,-33900.0,33900.0,abs(),sign-flip entry error; abs() applied
+TR-018489,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-018577,weight,-36281.0,36281.0,abs(),sign-flip entry error; abs() applied
+TR-018802,weight,-37981.0,37981.0,abs(),sign-flip entry error; abs() applied
+TR-018832,weight,-36369.0,36369.0,abs(),sign-flip entry error; abs() applied
+TR-019182,weight,-39829.0,39829.0,abs(),sign-flip entry error; abs() applied
+TR-019307,weight,-32282.0,32282.0,abs(),sign-flip entry error; abs() applied
+TR-019316,weight,-38986.0,38986.0,abs(),sign-flip entry error; abs() applied
+TR-019549,weight,-30379.0,30379.0,abs(),sign-flip entry error; abs() applied
+TR-019786,weight,-31906.0,31906.0,abs(),sign-flip entry error; abs() applied
+TR-020068,weight,-31721.0,31721.0,abs(),sign-flip entry error; abs() applied
+TR-020464,weight,-39773.0,39773.0,abs(),sign-flip entry error; abs() applied
+TR-020467,weight,-5000.0,5000.0,abs(),sign-flip entry error; abs() applied
+TR-020489,weight,-33450.0,33450.0,abs(),sign-flip entry error; abs() applied
+TR-020577,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-020878,weight,-34434.0,34434.0,abs(),sign-flip entry error; abs() applied
+TR-020883,weight,-19389.0,19389.0,abs(),sign-flip entry error; abs() applied
+TR-021162,weight,-43938.0,43938.0,abs(),sign-flip entry error; abs() applied
+TR-021224,weight,-13876.0,13876.0,abs(),sign-flip entry error; abs() applied
+TR-021241,weight,-37318.0,37318.0,abs(),sign-flip entry error; abs() applied
+TR-021400,weight,-23480.0,23480.0,abs(),sign-flip entry error; abs() applied
+TR-021521,weight,-36652.0,36652.0,abs(),sign-flip entry error; abs() applied
+TR-021598,weight,-36776.0,36776.0,abs(),sign-flip entry error; abs() applied
+TR-021820,weight,-29306.0,29306.0,abs(),sign-flip entry error; abs() applied
+TR-021865,weight,-44568.0,44568.0,abs(),sign-flip entry error; abs() applied
+TR-021939,weight,-33276.0,33276.0,abs(),sign-flip entry error; abs() applied
+TR-022200,weight,-34769.0,34769.0,abs(),sign-flip entry error; abs() applied
+TR-022255,weight,-36485.0,36485.0,abs(),sign-flip entry error; abs() applied
+TR-022279,weight,-33487.0,33487.0,abs(),sign-flip entry error; abs() applied
+TR-022285,weight,-35421.0,35421.0,abs(),sign-flip entry error; abs() applied
+TR-022423,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-022459,weight,-32048.0,32048.0,abs(),sign-flip entry error; abs() applied
+TR-022491,weight,-27722.0,27722.0,abs(),sign-flip entry error; abs() applied
+TR-022548,weight,-25982.0,25982.0,abs(),sign-flip entry error; abs() applied
+TR-022599,weight,-34309.0,34309.0,abs(),sign-flip entry error; abs() applied
+TR-022690,weight,-29107.0,29107.0,abs(),sign-flip entry error; abs() applied
+TR-023076,weight,-44572.0,44572.0,abs(),sign-flip entry error; abs() applied
+TR-023101,weight,-38564.0,38564.0,abs(),sign-flip entry error; abs() applied
+TR-023250,weight,-39621.0,39621.0,abs(),sign-flip entry error; abs() applied
+TR-023382,weight,-25307.0,25307.0,abs(),sign-flip entry error; abs() applied
+TR-023384,weight,-30409.0,30409.0,abs(),sign-flip entry error; abs() applied
+TR-023426,weight,-41712.0,41712.0,abs(),sign-flip entry error; abs() applied
+TR-023604,weight,-36388.0,36388.0,abs(),sign-flip entry error; abs() applied
+TR-023757,weight,-35374.0,35374.0,abs(),sign-flip entry error; abs() applied
+TR-023889,weight,-42931.0,42931.0,abs(),sign-flip entry error; abs() applied
+TR-024039,weight,-19170.0,19170.0,abs(),sign-flip entry error; abs() applied
+TR-024193,weight,-38593.0,38593.0,abs(),sign-flip entry error; abs() applied
+TR-024392,weight,-25630.0,25630.0,abs(),sign-flip entry error; abs() applied
+TR-024643,weight,-36687.0,36687.0,abs(),sign-flip entry error; abs() applied
+TR-024985,weight,-21836.0,21836.0,abs(),sign-flip entry error; abs() applied
+TR-025020,weight,-19644.0,19644.0,abs(),sign-flip entry error; abs() applied
+TR-025359,weight,-25447.0,25447.0,abs(),sign-flip entry error; abs() applied
+TR-025434,weight,-31544.0,31544.0,abs(),sign-flip entry error; abs() applied
+TR-025489,weight,-29271.0,29271.0,abs(),sign-flip entry error; abs() applied
+TR-025490,weight,-37273.0,37273.0,abs(),sign-flip entry error; abs() applied
+TR-025612,weight,-28873.0,28873.0,abs(),sign-flip entry error; abs() applied
+TR-025759,weight,-28169.0,28169.0,abs(),sign-flip entry error; abs() applied
+TR-026027,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-026107,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-026411,weight,-25445.0,25445.0,abs(),sign-flip entry error; abs() applied
+TR-026442,weight,-23092.0,23092.0,abs(),sign-flip entry error; abs() applied
+TR-026499,weight,-35131.0,35131.0,abs(),sign-flip entry error; abs() applied
+TR-027002,weight,-19508.0,19508.0,abs(),sign-flip entry error; abs() applied
+TR-027034,weight,-23683.0,23683.0,abs(),sign-flip entry error; abs() applied
+TR-027507,weight,-28366.0,28366.0,abs(),sign-flip entry error; abs() applied
+TR-027525,weight,-31558.0,31558.0,abs(),sign-flip entry error; abs() applied
+TR-027667,weight,-38757.0,38757.0,abs(),sign-flip entry error; abs() applied
+TR-027752,weight,-23892.0,23892.0,abs(),sign-flip entry error; abs() applied
+TR-027922,weight,-38386.0,38386.0,abs(),sign-flip entry error; abs() applied
+TR-027945,weight,-29838.0,29838.0,abs(),sign-flip entry error; abs() applied
+TR-028025,weight,-30260.0,30260.0,abs(),sign-flip entry error; abs() applied
+TR-028187,weight,-21866.0,21866.0,abs(),sign-flip entry error; abs() applied
+TR-028222,weight,-44426.0,44426.0,abs(),sign-flip entry error; abs() applied
+TR-028441,weight,-21586.0,21586.0,abs(),sign-flip entry error; abs() applied
+TR-028491,weight,-36574.0,36574.0,abs(),sign-flip entry error; abs() applied
+TR-028878,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-029036,weight,-44300.0,44300.0,abs(),sign-flip entry error; abs() applied
+TR-029121,weight,-12836.0,12836.0,abs(),sign-flip entry error; abs() applied
+TR-029359,weight,-34978.0,34978.0,abs(),sign-flip entry error; abs() applied
+TR-029417,weight,-33033.0,33033.0,abs(),sign-flip entry error; abs() applied
+TR-029488,weight,-34904.0,34904.0,abs(),sign-flip entry error; abs() applied
+TR-029876,weight,-33098.0,33098.0,abs(),sign-flip entry error; abs() applied
+TR-029899,weight,-27024.0,27024.0,abs(),sign-flip entry error; abs() applied
+TR-030076,weight,-19105.0,19105.0,abs(),sign-flip entry error; abs() applied
+TR-030386,weight,-25580.0,25580.0,abs(),sign-flip entry error; abs() applied
+TR-030516,weight,-35457.0,35457.0,abs(),sign-flip entry error; abs() applied
+TR-030686,weight,-44754.0,44754.0,abs(),sign-flip entry error; abs() applied
+TR-030916,weight,-22027.0,22027.0,abs(),sign-flip entry error; abs() applied
+TR-030940,weight,-26457.0,26457.0,abs(),sign-flip entry error; abs() applied
+TR-031051,weight,-36273.0,36273.0,abs(),sign-flip entry error; abs() applied
+TR-031459,weight,-15977.0,15977.0,abs(),sign-flip entry error; abs() applied
+TR-032169,weight,-31390.0,31390.0,abs(),sign-flip entry error; abs() applied
+TR-032597,weight,-35533.0,35533.0,abs(),sign-flip entry error; abs() applied
+TR-032638,weight,-27591.0,27591.0,abs(),sign-flip entry error; abs() applied
+TR-032858,weight,-22972.0,22972.0,abs(),sign-flip entry error; abs() applied
+TR-032952,weight,-36359.0,36359.0,abs(),sign-flip entry error; abs() applied
+TR-033532,weight,-32720.0,32720.0,abs(),sign-flip entry error; abs() applied
+TR-033814,weight,-40881.0,40881.0,abs(),sign-flip entry error; abs() applied
+TR-034283,weight,-47500.0,47500.0,abs(),sign-flip entry error; abs() applied
+TR-034876,weight,-24191.0,24191.0,abs(),sign-flip entry error; abs() applied
+TR-035712,weight,-33705.0,33705.0,abs(),sign-flip entry error; abs() applied
+TR-035770,weight,-28521.0,28521.0,abs(),sign-flip entry error; abs() applied
+TR-035946,weight,-23199.0,23199.0,abs(),sign-flip entry error; abs() applied
+TR-036000,weight,-40080.0,40080.0,abs(),sign-flip entry error; abs() applied
+TR-036458,weight,-23331.0,23331.0,abs(),sign-flip entry error; abs() applied
+TR-036594,weight,-26362.0,26362.0,abs(),sign-flip entry error; abs() applied
+TR-036596,weight,-16901.0,16901.0,abs(),sign-flip entry error; abs() applied
+TR-036769,weight,-33494.0,33494.0,abs(),sign-flip entry error; abs() applied
+TR-037285,weight,-31453.0,31453.0,abs(),sign-flip entry error; abs() applied
+TR-037387,weight,-31268.0,31268.0,abs(),sign-flip entry error; abs() applied
+TR-037406,weight,-30378.0,30378.0,abs(),sign-flip entry error; abs() applied
+TR-037610,weight,-26020.0,26020.0,abs(),sign-flip entry error; abs() applied
+TR-038525,weight,-30839.0,30839.0,abs(),sign-flip entry error; abs() applied
+TR-038806,weight,-39242.0,39242.0,abs(),sign-flip entry error; abs() applied
+TR-039042,weight,-32397.0,32397.0,abs(),sign-flip entry error; abs() applied
+TR-039082,weight,-20180.0,20180.0,abs(),sign-flip entry error; abs() applied
+TR-039098,weight,-24397.0,24397.0,abs(),sign-flip entry error; abs() applied
+TR-039126,weight,-31560.0,31560.0,abs(),sign-flip entry error; abs() applied
+TR-039229,weight,-38535.0,38535.0,abs(),sign-flip entry error; abs() applied
+TR-039349,weight,-23983.0,23983.0,abs(),sign-flip entry error; abs() applied
+TR-039514,weight,-33699.0,33699.0,abs(),sign-flip entry error; abs() applied
+TR-039920,weight,-30943.0,30943.0,abs(),sign-flip entry error; abs() applied
+TR-040272,weight,-31212.0,31212.0,abs(),sign-flip entry error; abs() applied
+TR-040493,weight,-24471.0,24471.0,abs(),sign-flip entry error; abs() applied
+TR-040555,weight,-45221.0,45221.0,abs(),sign-flip entry error; abs() applied
+TR-040782,weight,-25982.0,25982.0,abs(),sign-flip entry error; abs() applied
+TR-040900,weight,-19750.0,19750.0,abs(),sign-flip entry error; abs() applied
+TR-040958,weight,-38068.0,38068.0,abs(),sign-flip entry error; abs() applied
+TR-041107,weight,-31935.0,31935.0,abs(),sign-flip entry error; abs() applied
+TR-041157,weight,-27674.0,27674.0,abs(),sign-flip entry error; abs() applied
+TR-041185,weight,-38340.0,38340.0,abs(),sign-flip entry error; abs() applied
+TR-041292,weight,-24867.0,24867.0,abs(),sign-flip entry error; abs() applied
+TR-041473,weight,-44395.0,44395.0,abs(),sign-flip entry error; abs() applied
+TR-041638,weight,-21194.0,21194.0,abs(),sign-flip entry error; abs() applied
+TR-041822,weight,-29209.0,29209.0,abs(),sign-flip entry error; abs() applied
+TR-041894,weight,-25616.0,25616.0,abs(),sign-flip entry error; abs() applied
+TR-041995,weight,-24646.0,24646.0,abs(),sign-flip entry error; abs() applied
+TR-042186,weight,-25804.0,25804.0,abs(),sign-flip entry error; abs() applied
+TR-043407,weight,-34903.0,34903.0,abs(),sign-flip entry error; abs() applied
+TR-043459,weight,-34863.0,34863.0,abs(),sign-flip entry error; abs() applied
+TR-043598,weight,-35282.0,35282.0,abs(),sign-flip entry error; abs() applied
+TR-043752,weight,-24412.0,24412.0,abs(),sign-flip entry error; abs() applied
+TR-043818,weight,-32569.0,32569.0,abs(),sign-flip entry error; abs() applied
+TR-043824,weight,-39325.0,39325.0,abs(),sign-flip entry error; abs() applied
+TR-043941,weight,-27654.0,27654.0,abs(),sign-flip entry error; abs() applied
+TR-044041,weight,-41272.0,41272.0,abs(),sign-flip entry error; abs() applied
+TR-044065,weight,-19060.0,19060.0,abs(),sign-flip entry error; abs() applied
+TR-044271,weight,-21645.0,21645.0,abs(),sign-flip entry error; abs() applied
+TR-044379,weight,-26959.0,26959.0,abs(),sign-flip entry error; abs() applied
+TR-044382,weight,-20894.0,20894.0,abs(),sign-flip entry error; abs() applied
+TR-044441,weight,-26628.0,26628.0,abs(),sign-flip entry error; abs() applied
+TR-044701,weight,-23606.0,23606.0,abs(),sign-flip entry error; abs() applied
+TR-044850,weight,-39085.0,39085.0,abs(),sign-flip entry error; abs() applied
+TR-045142,weight,-39628.0,39628.0,abs(),sign-flip entry error; abs() applied
+TR-045410,weight,-28773.0,28773.0,abs(),sign-flip entry error; abs() applied
+TR-045631,weight,-22295.0,22295.0,abs(),sign-flip entry error; abs() applied
+TR-045913,weight,-38106.0,38106.0,abs(),sign-flip entry error; abs() applied
+TR-045981,weight,-26959.0,26959.0,abs(),sign-flip entry error; abs() applied
+TR-046127,weight,-23865.0,23865.0,abs(),sign-flip entry error; abs() applied
+TR-046198,weight,-27695.0,27695.0,abs(),sign-flip entry error; abs() applied
+TR-046485,weight,-36959.0,36959.0,abs(),sign-flip entry error; abs() applied
+TR-046506,weight,-26380.0,26380.0,abs(),sign-flip entry error; abs() applied
+TR-046511,weight,-41218.0,41218.0,abs(),sign-flip entry error; abs() applied
+TR-046929,weight,-32790.0,32790.0,abs(),sign-flip entry error; abs() applied
+TR-046945,weight,-25999.0,25999.0,abs(),sign-flip entry error; abs() applied
+TR-046965,weight,-26533.0,26533.0,abs(),sign-flip entry error; abs() applied
+TR-047405,weight,-24142.0,24142.0,abs(),sign-flip entry error; abs() applied
+TR-047432,weight,-35617.0,35617.0,abs(),sign-flip entry error; abs() applied
+TR-047736,weight,-43951.0,43951.0,abs(),sign-flip entry error; abs() applied
+TR-047851,weight,-28144.0,28144.0,abs(),sign-flip entry error; abs() applied
+TR-047869,weight,-36262.0,36262.0,abs(),sign-flip entry error; abs() applied
+TR-000324,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-000649,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-000695,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-000733,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-000912,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-000943,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-000964,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-001010,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-001022,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-001059,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-001133,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-001140,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-001208,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-001254,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-001737,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-001857,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-001909,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-001924,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-001932,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-001965,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-001996,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-002065,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-002509,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-002905,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-003017,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-003051,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-003531,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-003599,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-003717,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-003915,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-004288,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-004322,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-004475,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-004722,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-004961,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-004984,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-005016,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-005065,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-005585,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-005604,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-005672,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-005859,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-005945,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-006029,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-006408,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-006563,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-006729,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-006906,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-006943,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-007076,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-007285,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-007322,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-007337,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-007373,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-007433,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-007828,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-007982,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-008327,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-008390,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-008395,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-008413,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-008439,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-008583,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-008666,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-008700,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-008963,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-009215,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-009457,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-010143,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-010239,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-010355,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-010482,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-010516,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-010592,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-010604,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-010846,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-010917,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-010995,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-011048,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-011097,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-011101,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-011244,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-011364,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-011443,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-011659,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-011676,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-011894,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-011945,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-012027,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-012163,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-012329,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-012555,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-012678,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-012689,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-012716,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-012790,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-013158,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-013211,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-013618,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-013652,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-013769,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-013959,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-014209,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-014493,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-014668,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-014679,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-014952,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-014963,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-015096,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-015268,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-015720,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-015734,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-015847,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-015929,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-016216,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-016409,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-017284,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-017313,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-017966,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-018121,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-018208,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-018309,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-019037,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-019514,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-019520,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-019666,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-020100,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-020115,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-020171,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-020213,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-020239,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-020308,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-020324,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-020329,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-020576,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-020645,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-020804,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-021092,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-021332,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-021804,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-021944,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-022572,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-023393,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-023403,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-023851,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-024122,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-024542,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-024800,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-024836,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-025062,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-025356,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-025451,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-026143,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-026156,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-026455,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-026525,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-026665,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-026743,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-026897,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-026962,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-027025,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-027419,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-027556,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-027642,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-027696,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-027738,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-027913,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-027952,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-027978,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-028076,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-028266,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-028366,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-028415,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-028428,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-028520,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-028546,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-028707,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-028996,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-029229,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-029404,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-029491,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-030039,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-030091,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-030177,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-030181,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-030238,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-030358,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-030429,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-030687,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-030798,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-031054,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-031091,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-031218,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-031258,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-031385,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-031759,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-031789,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-031973,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-032010,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-032086,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-032159,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-032303,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-032723,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-033269,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-033304,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-033613,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-033848,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-034039,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-034218,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-034315,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-034435,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-034562,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-034763,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-035082,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-035159,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-035219,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-035246,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-035711,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-035925,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-036119,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-036207,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-036258,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-036334,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-036646,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-036808,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-037228,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-037319,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-037368,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-037400,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-037709,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-037895,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-037982,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-037992,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-038248,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-038299,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-038574,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-038923,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-039403,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-039628,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-039640,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-039690,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-039711,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-039725,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-039900,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-040133,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-040231,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-040288,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-040405,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-040551,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-040581,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-040590,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-040777,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-040952,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-041041,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-041097,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-041108,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-041379,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-041393,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-041525,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-041616,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-041658,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-041966,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-042353,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-042373,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-042400,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-042440,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-042628,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-042966,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-043437,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-043492,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-043501,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-043577,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-043605,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-043855,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-043864,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-044289,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-044562,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-045150,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-045197,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-045257,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-045295,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-045421,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-045636,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-045673,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-045763,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-045835,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-045865,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-046286,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-046567,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-046686,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-046774,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-046819,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-047041,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-047109,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-047452,weight,,31577.0,equipment_median,missing weight; Reefer median
+TR-047474,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-047479,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-047583,weight,,31532.5,equipment_median,missing weight; Flatbed median
+TR-047701,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-047809,weight,,31444.0,equipment_median,missing weight; Dry Van median
+TR-000117,market_index,,0.9625900000000001,date_median,missing market_index
+TR-000227,market_index,,0.98903,date_median,missing market_index
+TR-000312,market_index,,0.98903,date_median,missing market_index
+TR-000512,market_index,,0.855715,date_median,missing market_index
+TR-000532,market_index,,0.855715,date_median,missing market_index
+TR-000630,market_index,,0.80003,date_median,missing market_index
+TR-000645,market_index,,0.80003,date_median,missing market_index
+TR-000906,market_index,,0.81312,date_median,missing market_index
+TR-001013,market_index,,0.88889,date_median,missing market_index
+TR-001275,market_index,,0.971425,date_median,missing market_index
+TR-001300,market_index,,0.9983,date_median,missing market_index
+TR-001306,market_index,,0.9983,date_median,missing market_index
+TR-001569,market_index,,0.9569399999999999,date_median,missing market_index
+TR-001788,market_index,,0.80812,date_median,missing market_index
+TR-001846,market_index,,0.80812,date_median,missing market_index
+TR-001895,market_index,,0.80812,date_median,missing market_index
+TR-002639,market_index,,0.97499,date_median,missing market_index
+TR-002680,market_index,,0.97499,date_median,missing market_index
+TR-002783,market_index,,0.88642,date_median,missing market_index
+TR-002795,market_index,,0.88642,date_median,missing market_index
+TR-002993,market_index,,0.8289949999999999,date_median,missing market_index
+TR-003043,market_index,,0.84334,date_median,missing market_index
+TR-003339,market_index,,1.00659,date_median,missing market_index
+TR-003544,market_index,,1.03543,date_median,missing market_index
+TR-003581,market_index,,1.03543,date_median,missing market_index
+TR-003710,market_index,,0.98429,date_median,missing market_index
+TR-003746,market_index,,0.98429,date_median,missing market_index
+TR-003878,market_index,,0.90686,date_median,missing market_index
+TR-003987,market_index,,0.8524700000000001,date_median,missing market_index
+TR-004026,market_index,,0.8524700000000001,date_median,missing market_index
+TR-004082,market_index,,0.8524700000000001,date_median,missing market_index
+TR-004121,market_index,,0.8524700000000001,date_median,missing market_index
+TR-004198,market_index,,0.85943,date_median,missing market_index
+TR-004243,market_index,,0.85943,date_median,missing market_index
+TR-004707,market_index,,1.0532599999999999,date_median,missing market_index
+TR-004867,market_index,,1.00549,date_median,missing market_index
+TR-005051,market_index,,0.9262349999999999,date_median,missing market_index
+TR-005209,market_index,,0.875425,date_median,missing market_index
+TR-005210,market_index,,0.875425,date_median,missing market_index
+TR-005243,market_index,,0.875425,date_median,missing market_index
+TR-005257,market_index,,0.88426,date_median,missing market_index
+TR-005349,market_index,,0.88426,date_median,missing market_index
+TR-005408,market_index,,0.88426,date_median,missing market_index
+TR-005632,market_index,,1.041925,date_median,missing market_index
+TR-005875,market_index,,1.071205,date_median,missing market_index
+TR-005954,market_index,,1.03441,date_median,missing market_index
+TR-006033,market_index,,1.03441,date_median,missing market_index
+TR-006305,market_index,,0.88198,date_median,missing market_index
+TR-006834,market_index,,1.09486,date_median,missing market_index
+TR-006945,market_index,,1.09486,date_median,missing market_index
+TR-007199,market_index,,0.96609,date_median,missing market_index
+TR-007324,market_index,,0.90559,date_median,missing market_index
+TR-007364,market_index,,0.90559,date_median,missing market_index
+TR-007470,market_index,,0.91778,date_median,missing market_index
+TR-007516,market_index,,0.91778,date_median,missing market_index
+TR-007537,market_index,,0.91778,date_median,missing market_index
+TR-007651,market_index,,0.99928,date_median,missing market_index
+TR-007719,market_index,,1.0807449999999998,date_median,missing market_index
+TR-007775,market_index,,1.0807449999999998,date_median,missing market_index
+TR-007799,market_index,,1.0807449999999998,date_median,missing market_index
+TR-007952,market_index,,1.1171,date_median,missing market_index
+TR-007996,market_index,,1.1171,date_median,missing market_index
+TR-008005,market_index,,1.1171,date_median,missing market_index
+TR-008328,market_index,,0.9864850000000001,date_median,missing market_index
+TR-008441,market_index,,0.92877,date_median,missing market_index
+TR-008706,market_index,,1.017875,date_median,missing market_index
+TR-009055,market_index,,1.13154,date_median,missing market_index
+TR-009082,market_index,,1.13154,date_median,missing market_index
+TR-009179,market_index,,1.08567,date_median,missing market_index
+TR-009217,market_index,,1.08567,date_median,missing market_index
+TR-009222,market_index,,1.08567,date_median,missing market_index
+TR-009249,market_index,,1.08567,date_median,missing market_index
+TR-009371,market_index,,1.00354,date_median,missing market_index
+TR-009610,market_index,,0.9595199999999999,date_median,missing market_index
+TR-009623,market_index,,0.9595199999999999,date_median,missing market_index
+TR-009798,market_index,,1.039835,date_median,missing market_index
+TR-009927,market_index,,1.11825,date_median,missing market_index
+TR-010213,market_index,,1.15744,date_median,missing market_index
+TR-010351,market_index,,1.10501,date_median,missing market_index
+TR-010405,market_index,,1.0248,date_median,missing market_index
+TR-010457,market_index,,1.0248,date_median,missing market_index
+TR-010504,market_index,,1.0248,date_median,missing market_index
+TR-010745,market_index,,0.984795,date_median,missing market_index
+TR-010764,market_index,,0.984795,date_median,missing market_index
+TR-010818,market_index,,0.984795,date_median,missing market_index
+TR-010903,market_index,,1.0564,date_median,missing market_index
+TR-011126,market_index,,1.1419,date_median,missing market_index
+TR-011223,market_index,,1.17113,date_median,missing market_index
+TR-011521,market_index,,1.12904,date_median,missing market_index
+TR-011711,market_index,,0.98726,date_median,missing market_index
+TR-011727,market_index,,0.98726,date_median,missing market_index
+TR-011741,market_index,,0.98726,date_median,missing market_index
+TR-011850,market_index,,1.00182,date_median,missing market_index
+TR-012182,market_index,,1.16424,date_median,missing market_index
+TR-012394,market_index,,1.19306,date_median,missing market_index
+TR-012429,market_index,,1.19306,date_median,missing market_index
+TR-012440,market_index,,1.19306,date_median,missing market_index
+TR-012531,market_index,,1.152065,date_median,missing market_index
+TR-012561,market_index,,1.152065,date_median,missing market_index
+TR-012731,market_index,,1.06404,date_median,missing market_index
+TR-012871,market_index,,1.0031,date_median,missing market_index
+TR-012981,market_index,,1.01876,date_median,missing market_index
+TR-013306,market_index,,1.17734,date_median,missing market_index
+TR-013444,market_index,,1.17734,date_median,missing market_index
+TR-013515,market_index,,1.20956,date_median,missing market_index
+TR-013588,market_index,,1.20956,date_median,missing market_index
+TR-013639,market_index,,1.162845,date_median,missing market_index
+TR-013667,market_index,,1.162845,date_median,missing market_index
+TR-013711,market_index,,1.162845,date_median,missing market_index
+TR-013715,market_index,,1.162845,date_median,missing market_index
+TR-013889,market_index,,1.0789,date_median,missing market_index
+TR-013894,market_index,,1.0789,date_median,missing market_index
+TR-014008,market_index,,1.0234450000000002,date_median,missing market_index
+TR-014163,market_index,,1.03633,date_median,missing market_index
+TR-014235,market_index,,1.03633,date_median,missing market_index
+TR-014259,market_index,,1.03633,date_median,missing market_index
+TR-014364,market_index,,1.11756,date_median,missing market_index
+TR-014628,market_index,,1.19892,date_median,missing market_index
+TR-014865,market_index,,1.18413,date_median,missing market_index
+TR-015239,market_index,,1.03866,date_median,missing market_index
+TR-015324,market_index,,1.049915,date_median,missing market_index
+TR-015360,market_index,,1.049915,date_median,missing market_index
+TR-015484,market_index,,1.12836,date_median,missing market_index
+TR-015499,market_index,,1.12836,date_median,missing market_index
+TR-015605,market_index,,1.12836,date_median,missing market_index
+TR-015626,market_index,,1.21521,date_median,missing market_index
+TR-015691,market_index,,1.21521,date_median,missing market_index
+TR-015916,market_index,,1.202295,date_median,missing market_index
+TR-015927,market_index,,1.202295,date_median,missing market_index
+TR-016140,market_index,,1.112295,date_median,missing market_index
+TR-016245,market_index,,1.04953,date_median,missing market_index
+TR-016314,market_index,,1.04953,date_median,missing market_index
+TR-016403,market_index,,1.0625,date_median,missing market_index
+TR-016497,market_index,,1.0625,date_median,missing market_index
+TR-016570,market_index,,1.14343,date_median,missing market_index
+TR-016576,market_index,,1.14343,date_median,missing market_index
+TR-016620,market_index,,1.14343,date_median,missing market_index
+TR-016696,market_index,,1.14343,date_median,missing market_index
+TR-016739,market_index,,1.33779,date_median,missing market_index
+TR-017525,market_index,,1.1932,date_median,missing market_index
+TR-017662,market_index,,1.1932,date_median,missing market_index
+TR-017905,market_index,,1.3448799999999999,date_median,missing market_index
+TR-017980,market_index,,1.3448799999999999,date_median,missing market_index
+TR-017988,market_index,,1.3448799999999999,date_median,missing market_index
+TR-018233,market_index,,1.3321,date_median,missing market_index
+TR-018259,market_index,,1.3321,date_median,missing market_index
+TR-018399,market_index,,1.24679,date_median,missing market_index
+TR-019569,market_index,,1.25793,date_median,missing market_index
+TR-019587,market_index,,1.25793,date_median,missing market_index
+TR-019726,market_index,,1.19709,date_median,missing market_index
+TR-019806,market_index,,1.20276,date_median,missing market_index
+TR-020205,market_index,,1.36201,date_median,missing market_index
+TR-020352,market_index,,1.396235,date_median,missing market_index
+TR-020635,market_index,,1.25684,date_median,missing market_index
+TR-020642,market_index,,1.25684,date_median,missing market_index
+TR-020708,market_index,,1.201715,date_median,missing market_index
+TR-020892,market_index,,1.21217,date_median,missing market_index
+TR-020916,market_index,,1.21217,date_median,missing market_index
+TR-021012,market_index,,1.28812,date_median,missing market_index
+TR-021039,market_index,,1.28812,date_median,missing market_index
+TR-021125,market_index,,1.28812,date_median,missing market_index
+TR-021233,market_index,,1.36966,date_median,missing market_index
+TR-021410,market_index,,1.400795,date_median,missing market_index
+TR-021513,market_index,,1.34374,date_median,missing market_index
+TR-021539,market_index,,1.34374,date_median,missing market_index
+TR-021564,market_index,,1.34374,date_median,missing market_index
+TR-021755,market_index,,1.2071049999999999,date_median,missing market_index
+TR-022002,market_index,,1.21452,date_median,missing market_index
+TR-022058,market_index,,1.21452,date_median,missing market_index
+TR-022075,market_index,,1.29248,date_median,missing market_index
+TR-022141,market_index,,1.29248,date_median,missing market_index
+TR-022168,market_index,,1.29248,date_median,missing market_index
+TR-022206,market_index,,1.29248,date_median,missing market_index
+TR-022359,market_index,,1.36837,date_median,missing market_index
+TR-022413,market_index,,1.39998,date_median,missing market_index
+TR-022434,market_index,,1.39998,date_median,missing market_index
+TR-022715,market_index,,1.26331,date_median,missing market_index
+TR-022911,market_index,,1.205055,date_median,missing market_index
+TR-022930,market_index,,1.205055,date_median,missing market_index
+TR-023051,market_index,,1.21535,date_median,missing market_index
+TR-023081,market_index,,1.21535,date_median,missing market_index
+TR-023140,market_index,,1.21535,date_median,missing market_index
+TR-023245,market_index,,1.28984,date_median,missing market_index
+TR-023294,market_index,,1.28984,date_median,missing market_index
+TR-023782,market_index,,1.35123,date_median,missing market_index
+TR-023825,market_index,,1.35123,date_median,missing market_index
+TR-023903,market_index,,1.266235,date_median,missing market_index
+TR-023921,market_index,,1.266235,date_median,missing market_index
+TR-023925,market_index,,1.266235,date_median,missing market_index
+TR-023961,market_index,,1.266235,date_median,missing market_index
+TR-024051,market_index,,1.20362,date_median,missing market_index
+TR-024109,market_index,,1.20362,date_median,missing market_index
+TR-024245,market_index,,1.217165,date_median,missing market_index
+TR-024287,market_index,,1.217165,date_median,missing market_index
+TR-024867,market_index,,1.34471,date_median,missing market_index
+TR-024999,market_index,,1.34471,date_median,missing market_index
+TR-025030,market_index,,1.2653699999999999,date_median,missing market_index
+TR-025081,market_index,,1.2653699999999999,date_median,missing market_index
+TR-025250,market_index,,1.200385,date_median,missing market_index
+TR-025303,market_index,,1.2119,date_median,missing market_index
+TR-025426,market_index,,1.2119,date_median,missing market_index
+TR-025459,market_index,,1.2119,date_median,missing market_index
+TR-025618,market_index,,1.36511,date_median,missing market_index
+TR-025745,market_index,,1.36511,date_median,missing market_index
+TR-025800,market_index,,1.39304,date_median,missing market_index
+TR-025831,market_index,,1.39304,date_median,missing market_index
+TR-025936,market_index,,1.33328,date_median,missing market_index
+TR-025945,market_index,,1.33328,date_median,missing market_index
+TR-026204,market_index,,1.19519,date_median,missing market_index
+TR-026222,market_index,,1.19519,date_median,missing market_index
+TR-026259,market_index,,1.19519,date_median,missing market_index
+TR-026307,market_index,,1.19519,date_median,missing market_index
+TR-026351,market_index,,1.19519,date_median,missing market_index
+TR-026386,market_index,,1.20483,date_median,missing market_index
+TR-026401,market_index,,1.20483,date_median,missing market_index
+TR-026454,market_index,,1.20483,date_median,missing market_index
+TR-026516,market_index,,1.20483,date_median,missing market_index
+TR-026612,market_index,,1.27523,date_median,missing market_index
+TR-027354,market_index,,1.247155,date_median,missing market_index
+TR-027410,market_index,,1.18887,date_median,missing market_index
+TR-027542,market_index,,1.1948400000000001,date_median,missing market_index
+TR-027622,market_index,,1.1948400000000001,date_median,missing market_index
+TR-027809,market_index,,1.265135,date_median,missing market_index
+TR-027939,market_index,,1.346345,date_median,missing market_index
+TR-027955,market_index,,1.346345,date_median,missing market_index
+TR-028166,market_index,,1.37314,date_median,missing market_index
+TR-028231,market_index,,1.323925,date_median,missing market_index
+TR-028239,market_index,,1.323925,date_median,missing market_index
+TR-028470,market_index,,1.23884,date_median,missing market_index
+TR-028595,market_index,,1.17399,date_median,missing market_index
+TR-028769,market_index,,1.1826050000000001,date_median,missing market_index
+TR-028779,market_index,,1.1826050000000001,date_median,missing market_index
+TR-028857,market_index,,1.2512050000000001,date_median,missing market_index
+TR-028996,market_index,,1.33099,date_median,missing market_index
+TR-029007,market_index,,1.33099,date_median,missing market_index
+TR-029464,market_index,,1.22361,date_median,missing market_index
+TR-029601,market_index,,1.22361,date_median,missing market_index
+TR-030160,market_index,,1.3239,date_median,missing market_index
+TR-030317,market_index,,1.343855,date_median,missing market_index
+TR-030351,market_index,,1.343855,date_median,missing market_index
+TR-030462,market_index,,1.2959049999999999,date_median,missing market_index
+TR-030596,market_index,,1.20818,date_median,missing market_index
+TR-030668,market_index,,1.20818,date_median,missing market_index
+TR-030897,market_index,,1.14443,date_median,missing market_index
+TR-031018,market_index,,1.148545,date_median,missing market_index
+TR-031289,market_index,,1.304115,date_median,missing market_index
+TR-031306,market_index,,1.304115,date_median,missing market_index
+TR-031349,market_index,,1.304115,date_median,missing market_index
+TR-031380,market_index,,1.33254,date_median,missing market_index
+TR-031714,market_index,,1.1948,date_median,missing market_index
+TR-031729,market_index,,1.1948,date_median,missing market_index
+TR-031796,market_index,,1.1948,date_median,missing market_index
+TR-031909,market_index,,1.12623,date_median,missing market_index
+TR-032302,market_index,,1.29095,date_median,missing market_index
+TR-032323,market_index,,1.29095,date_median,missing market_index
+TR-032397,market_index,,1.29095,date_median,missing market_index
+TR-032546,market_index,,1.31583,date_median,missing market_index
+TR-032635,market_index,,1.09632,date_median,missing market_index
+TR-032696,market_index,,1.09632,date_median,missing market_index
+TR-032727,market_index,,1.09632,date_median,missing market_index
+TR-032938,market_index,,0.94164,date_median,missing market_index
+TR-032945,market_index,,0.94164,date_median,missing market_index
+TR-032979,market_index,,0.94164,date_median,missing market_index
+TR-033057,market_index,,0.94164,date_median,missing market_index
+TR-033071,market_index,,0.94164,date_median,missing market_index
+TR-033228,market_index,,1.023555,date_median,missing market_index
+TR-033233,market_index,,1.023555,date_median,missing market_index
+TR-033328,market_index,,1.023555,date_median,missing market_index
+TR-033794,market_index,,1.07602,date_median,missing market_index
+TR-034381,market_index,,1.00376,date_median,missing market_index
+TR-034459,market_index,,1.00376,date_median,missing market_index
+TR-034703,market_index,,1.10672,date_median,missing market_index
+TR-034808,market_index,,1.10672,date_median,missing market_index
+TR-034831,market_index,,1.10672,date_median,missing market_index
+TR-034913,market_index,,1.06189,date_median,missing market_index
+TR-034914,market_index,,1.06189,date_median,missing market_index
+TR-035154,market_index,,0.905735,date_median,missing market_index
+TR-035398,market_index,,0.980415,date_median,missing market_index
+TR-035552,market_index,,1.064435,date_median,missing market_index
+TR-035753,market_index,,1.08956,date_median,missing market_index
+TR-035884,market_index,,1.04086,date_median,missing market_index
+TR-035964,market_index,,1.04086,date_median,missing market_index
+TR-036051,market_index,,0.94795,date_median,missing market_index
+TR-036109,market_index,,0.94795,date_median,missing market_index
+TR-036145,market_index,,0.94795,date_median,missing market_index
+TR-036187,market_index,,0.88722,date_median,missing market_index
+TR-036377,market_index,,0.89367,date_median,missing market_index
+TR-036768,market_index,,1.04437,date_median,missing market_index
+TR-036784,market_index,,1.0671149999999998,date_median,missing market_index
+TR-036859,market_index,,1.0671149999999998,date_median,missing market_index
+TR-036877,market_index,,1.0671149999999998,date_median,missing market_index
+TR-037054,market_index,,1.01673,date_median,missing market_index
+TR-037165,market_index,,0.92835,date_median,missing market_index
+TR-037217,market_index,,0.92835,date_median,missing market_index
+TR-037522,market_index,,0.87446,date_median,missing market_index
+TR-037675,market_index,,0.94271,date_median,missing market_index
+TR-037904,market_index,,1.04961,date_median,missing market_index
+TR-038105,market_index,,0.99298,date_median,missing market_index
+TR-038117,market_index,,0.99298,date_median,missing market_index
+TR-038410,market_index,,0.84431,date_median,missing market_index
+TR-038476,market_index,,0.84431,date_median,missing market_index
+TR-038559,market_index,,0.850435,date_median,missing market_index
+TR-038783,market_index,,0.92441,date_median,missing market_index
+TR-038823,market_index,,1.003825,date_median,missing market_index
+TR-038902,market_index,,1.003825,date_median,missing market_index
+TR-038977,market_index,,1.02459,date_median,missing market_index
+TR-039003,market_index,,1.02459,date_median,missing market_index
+TR-039035,market_index,,1.02459,date_median,missing market_index
+TR-039349,market_index,,0.88474,date_median,missing market_index
+TR-039588,market_index,,0.8282,date_median,missing market_index
+TR-039649,market_index,,0.8282,date_median,missing market_index
+TR-039779,market_index,,0.89795,date_median,missing market_index
+TR-040131,market_index,,1.00903,date_median,missing market_index
+TR-040250,market_index,,0.9595499999999999,date_median,missing market_index
+TR-040474,market_index,,0.871275,date_median,missing market_index
+TR-040711,market_index,,0.81436,date_median,missing market_index
+TR-040811,market_index,,0.81436,date_median,missing market_index
+TR-041032,market_index,,0.96024,date_median,missing market_index
+TR-041099,market_index,,0.96024,date_median,missing market_index
+TR-041259,market_index,,0.99042,date_median,missing market_index
+TR-041621,market_index,,0.848655,date_median,missing market_index
+TR-041715,market_index,,0.78684,date_median,missing market_index
+TR-041953,market_index,,0.795995,date_median,missing market_index
+TR-042065,market_index,,0.865375,date_median,missing market_index
+TR-042091,market_index,,0.865375,date_median,missing market_index
+TR-042186,market_index,,0.94523,date_median,missing market_index
+TR-042248,market_index,,0.94523,date_median,missing market_index
+TR-042302,market_index,,0.966105,date_median,missing market_index
+TR-042303,market_index,,0.966105,date_median,missing market_index
+TR-042888,market_index,,0.7778,date_median,missing market_index
+TR-043112,market_index,,0.84907,date_median,missing market_index
+TR-043139,market_index,,0.84907,date_median,missing market_index
+TR-043283,market_index,,0.927645,date_median,missing market_index
+TR-043309,market_index,,0.927645,date_median,missing market_index
+TR-043316,market_index,,0.9565300000000001,date_median,missing market_index
+TR-043339,market_index,,0.9565300000000001,date_median,missing market_index
+TR-043426,market_index,,0.9565300000000001,date_median,missing market_index
+TR-043441,market_index,,0.9565300000000001,date_median,missing market_index
+TR-043470,market_index,,1.0305149999999998,date_median,missing market_index
+TR-043489,market_index,,1.0305149999999998,date_median,missing market_index
+TR-043514,market_index,,1.0305149999999998,date_median,missing market_index
+TR-044032,market_index,,0.891805,date_median,missing market_index
+TR-044143,market_index,,0.96323,date_median,missing market_index
+TR-044259,market_index,,0.96323,date_median,missing market_index
+TR-044395,market_index,,1.04411,date_median,missing market_index
+TR-044701,market_index,,1.0179399999999998,date_median,missing market_index
+TR-044750,market_index,,0.93054,date_median,missing market_index
+TR-044756,market_index,,0.93054,date_median,missing market_index
+TR-044806,market_index,,0.93054,date_median,missing market_index
+TR-044867,market_index,,0.93054,date_median,missing market_index
+TR-045095,market_index,,0.87614,date_median,missing market_index
+TR-045282,market_index,,0.949595,date_median,missing market_index
+TR-045310,market_index,,0.949595,date_median,missing market_index
+TR-045333,market_index,,0.949595,date_median,missing market_index
+TR-045834,market_index,,0.9155800000000001,date_median,missing market_index
+TR-045861,market_index,,0.9155800000000001,date_median,missing market_index
+TR-045925,market_index,,0.9155800000000001,date_median,missing market_index
+TR-046135,market_index,,0.86976,date_median,missing market_index
+TR-046230,market_index,,0.86976,date_median,missing market_index
+TR-046261,market_index,,0.86976,date_median,missing market_index
+TR-046379,market_index,,0.936755,date_median,missing market_index
+TR-046392,market_index,,0.936755,date_median,missing market_index
+TR-046427,market_index,,0.936755,date_median,missing market_index
+TR-046570,market_index,,1.015505,date_median,missing market_index
+TR-046729,market_index,,1.04795,date_median,missing market_index
+TR-046950,market_index,,0.90695,date_median,missing market_index
+TR-047085,market_index,,0.84737,date_median,missing market_index
+TR-047121,market_index,,0.84737,date_median,missing market_index
+TR-047129,market_index,,0.84737,date_median,missing market_index
+TR-047312,market_index,,0.858215,date_median,missing market_index
+TR-047318,market_index,,0.858215,date_median,missing market_index
+TR-047554,market_index,,1.01002,date_median,missing market_index
+TR-047613,market_index,,1.01002,date_median,missing market_index
+TR-047947,market_index,,0.9888,date_median,missing market_index
+TR-000389,posted_rate,5485.49,,dropped_rpm_gt_4,corrupt rate/mi 6.67 > 4.0
+TR-000470,posted_rate,10854.69,,dropped_rpm_gt_4,corrupt rate/mi 5.04 > 4.0
+TR-000786,posted_rate,4587.83,,dropped_rpm_gt_4,corrupt rate/mi 5.33 > 4.0
+TR-000871,posted_rate,4069.24,,dropped_rpm_gt_4,corrupt rate/mi 13.32 > 4.0
+TR-001150,posted_rate,1359.6,,dropped_rpm_gt_4,corrupt rate/mi 7.98 > 4.0
+TR-001176,posted_rate,1609.22,,dropped_rpm_gt_4,corrupt rate/mi 6.18 > 4.0
+TR-001330,posted_rate,7100.73,,dropped_rpm_gt_4,corrupt rate/mi 5.96 > 4.0
+TR-001416,posted_rate,2509.96,,dropped_rpm_gt_4,corrupt rate/mi 12.66 > 4.0
+TR-001418,posted_rate,4485.75,,dropped_rpm_gt_4,corrupt rate/mi 7.31 > 4.0
+TR-001467,posted_rate,24140.21,,dropped_rpm_gt_4,corrupt rate/mi 8.66 > 4.0
+TR-001747,posted_rate,6394.62,,dropped_rpm_gt_4,corrupt rate/mi 7.24 > 4.0
+TR-001950,posted_rate,13918.0,,dropped_rpm_gt_4,corrupt rate/mi 4.98 > 4.0
+TR-002031,posted_rate,10270.54,,dropped_rpm_gt_4,corrupt rate/mi 8.23 > 4.0
+TR-002048,posted_rate,5623.85,,dropped_rpm_gt_4,corrupt rate/mi 6.06 > 4.0
+TR-002073,posted_rate,1572.38,,dropped_rpm_gt_4,corrupt rate/mi 9.86 > 4.0
+TR-002219,posted_rate,4773.73,,dropped_rpm_gt_4,corrupt rate/mi 6.00 > 4.0
+TR-002222,posted_rate,11210.34,,dropped_rpm_gt_4,corrupt rate/mi 9.61 > 4.0
+TR-002224,posted_rate,12100.18,,dropped_rpm_gt_4,corrupt rate/mi 9.00 > 4.0
+TR-002470,posted_rate,4989.66,,dropped_rpm_gt_4,corrupt rate/mi 11.30 > 4.0
+TR-002515,posted_rate,9313.19,,dropped_rpm_gt_4,corrupt rate/mi 9.25 > 4.0
+TR-002663,posted_rate,10436.26,,dropped_rpm_gt_4,corrupt rate/mi 5.35 > 4.0
+TR-002769,posted_rate,4491.82,,dropped_rpm_gt_4,corrupt rate/mi 6.05 > 4.0
+TR-002786,posted_rate,3582.08,,dropped_rpm_gt_4,corrupt rate/mi 4.79 > 4.0
+TR-002804,posted_rate,3930.74,,dropped_rpm_gt_4,corrupt rate/mi 4.77 > 4.0
+TR-002869,posted_rate,2940.51,,dropped_rpm_gt_4,corrupt rate/mi 7.62 > 4.0
+TR-002976,posted_rate,3937.32,,dropped_rpm_gt_4,corrupt rate/mi 6.14 > 4.0
+TR-003029,posted_rate,7679.26,,dropped_rpm_gt_4,corrupt rate/mi 5.16 > 4.0
+TR-003187,posted_rate,12854.51,,dropped_rpm_gt_4,corrupt rate/mi 7.63 > 4.0
+TR-003354,posted_rate,22534.65,,dropped_rpm_gt_4,corrupt rate/mi 8.91 > 4.0
+TR-003880,posted_rate,3402.85,,dropped_rpm_gt_4,corrupt rate/mi 9.92 > 4.0
+TR-003909,posted_rate,8339.05,,dropped_rpm_gt_4,corrupt rate/mi 6.00 > 4.0
+TR-004035,posted_rate,1518.51,,dropped_rpm_gt_4,corrupt rate/mi 6.08 > 4.0
+TR-004042,posted_rate,9275.66,,dropped_rpm_gt_4,corrupt rate/mi 6.58 > 4.0
+TR-004315,posted_rate,3589.02,,dropped_rpm_gt_4,corrupt rate/mi 6.31 > 4.0
+TR-004389,posted_rate,8552.48,,dropped_rpm_gt_4,corrupt rate/mi 8.01 > 4.0
+TR-004420,posted_rate,5271.0,,dropped_rpm_gt_4,corrupt rate/mi 4.65 > 4.0
+TR-004486,posted_rate,1201.66,,dropped_rpm_gt_4,corrupt rate/mi 7.11 > 4.0
+TR-004490,posted_rate,5048.45,,dropped_rpm_gt_4,corrupt rate/mi 10.59 > 4.0
+TR-004658,posted_rate,17688.63,,dropped_rpm_gt_4,corrupt rate/mi 6.13 > 4.0
+TR-004744,posted_rate,14536.22,,dropped_rpm_gt_4,corrupt rate/mi 6.57 > 4.0
+TR-004780,posted_rate,5256.86,,dropped_rpm_gt_4,corrupt rate/mi 8.08 > 4.0
+TR-005135,posted_rate,809.86,,dropped_rpm_gt_4,corrupt rate/mi 9.18 > 4.0
+TR-005194,posted_rate,9080.04,,dropped_rpm_gt_4,corrupt rate/mi 8.58 > 4.0
+TR-005524,posted_rate,4790.22,,dropped_rpm_gt_4,corrupt rate/mi 8.33 > 4.0
+TR-005546,posted_rate,7772.01,,dropped_rpm_gt_4,corrupt rate/mi 4.77 > 4.0
+TR-005727,posted_rate,6494.7,,dropped_rpm_gt_4,corrupt rate/mi 6.02 > 4.0
+TR-005828,posted_rate,2899.13,,dropped_rpm_gt_4,corrupt rate/mi 6.24 > 4.0
+TR-006079,posted_rate,1550.14,,dropped_rpm_gt_4,corrupt rate/mi 10.31 > 4.0
+TR-006123,posted_rate,2907.97,,dropped_rpm_gt_4,corrupt rate/mi 5.41 > 4.0
+TR-006169,posted_rate,2220.18,,dropped_rpm_gt_4,corrupt rate/mi 5.53 > 4.0
+TR-006378,posted_rate,4241.97,,dropped_rpm_gt_4,corrupt rate/mi 6.23 > 4.0
+TR-006708,posted_rate,8091.49,,dropped_rpm_gt_4,corrupt rate/mi 8.78 > 4.0
+TR-006756,posted_rate,9457.25,,dropped_rpm_gt_4,corrupt rate/mi 6.29 > 4.0
+TR-006808,posted_rate,5927.63,,dropped_rpm_gt_4,corrupt rate/mi 6.25 > 4.0
+TR-006809,posted_rate,4887.74,,dropped_rpm_gt_4,corrupt rate/mi 6.25 > 4.0
+TR-006852,posted_rate,2886.92,,dropped_rpm_gt_4,corrupt rate/mi 8.40 > 4.0
+TR-006877,posted_rate,2058.1,,dropped_rpm_gt_4,corrupt rate/mi 8.90 > 4.0
+TR-006982,posted_rate,9825.71,,dropped_rpm_gt_4,corrupt rate/mi 4.36 > 4.0
+TR-007242,posted_rate,10945.08,,dropped_rpm_gt_4,corrupt rate/mi 7.80 > 4.0
+TR-007297,posted_rate,6369.91,,dropped_rpm_gt_4,corrupt rate/mi 7.25 > 4.0
+TR-007361,posted_rate,10115.44,,dropped_rpm_gt_4,corrupt rate/mi 5.81 > 4.0
+TR-007455,posted_rate,5737.51,,dropped_rpm_gt_4,corrupt rate/mi 7.23 > 4.0
+TR-007458,posted_rate,2171.46,,dropped_rpm_gt_4,corrupt rate/mi 8.82 > 4.0
+TR-007534,posted_rate,10537.71,,dropped_rpm_gt_4,corrupt rate/mi 9.11 > 4.0
+TR-007633,posted_rate,6646.55,,dropped_rpm_gt_4,corrupt rate/mi 6.62 > 4.0
+TR-007842,posted_rate,4368.67,,dropped_rpm_gt_4,corrupt rate/mi 12.38 > 4.0
+TR-008056,posted_rate,3093.85,,dropped_rpm_gt_4,corrupt rate/mi 8.55 > 4.0
+TR-008622,posted_rate,8453.3,,dropped_rpm_gt_4,corrupt rate/mi 9.09 > 4.0
+TR-009066,posted_rate,1427.64,,dropped_rpm_gt_4,corrupt rate/mi 7.44 > 4.0
+TR-009156,posted_rate,7214.86,,dropped_rpm_gt_4,corrupt rate/mi 7.06 > 4.0
+TR-009387,posted_rate,3915.85,,dropped_rpm_gt_4,corrupt rate/mi 9.73 > 4.0
+TR-009429,posted_rate,3587.96,,dropped_rpm_gt_4,corrupt rate/mi 7.03 > 4.0
+TR-009527,posted_rate,5417.77,,dropped_rpm_gt_4,corrupt rate/mi 6.77 > 4.0
+TR-009695,posted_rate,5417.5,,dropped_rpm_gt_4,corrupt rate/mi 4.49 > 4.0
+TR-009766,posted_rate,10036.5,,dropped_rpm_gt_4,corrupt rate/mi 5.06 > 4.0
+TR-009833,posted_rate,12422.22,,dropped_rpm_gt_4,corrupt rate/mi 9.92 > 4.0
+TR-009877,posted_rate,4109.58,,dropped_rpm_gt_4,corrupt rate/mi 7.92 > 4.0
+TR-009990,posted_rate,7768.03,,dropped_rpm_gt_4,corrupt rate/mi 6.07 > 4.0
+TR-010000,posted_rate,10769.23,,dropped_rpm_gt_4,corrupt rate/mi 10.07 > 4.0
+TR-010174,posted_rate,3624.74,,dropped_rpm_gt_4,corrupt rate/mi 11.77 > 4.0
+TR-010186,posted_rate,5426.96,,dropped_rpm_gt_4,corrupt rate/mi 4.52 > 4.0
+TR-010384,posted_rate,1895.79,,dropped_rpm_gt_4,corrupt rate/mi 7.81 > 4.0
+TR-010387,posted_rate,11247.8,,dropped_rpm_gt_4,corrupt rate/mi 9.99 > 4.0
+TR-010916,posted_rate,4776.34,,dropped_rpm_gt_4,corrupt rate/mi 7.00 > 4.0
+TR-010955,posted_rate,10168.3,,dropped_rpm_gt_4,corrupt rate/mi 8.71 > 4.0
+TR-011344,posted_rate,5316.68,,dropped_rpm_gt_4,corrupt rate/mi 4.79 > 4.0
+TR-011363,posted_rate,3760.75,,dropped_rpm_gt_4,corrupt rate/mi 10.42 > 4.0
+TR-011425,posted_rate,2353.6,,dropped_rpm_gt_4,corrupt rate/mi 7.96 > 4.0
+TR-011484,posted_rate,1280.51,,dropped_rpm_gt_4,corrupt rate/mi 7.60 > 4.0
+TR-011493,posted_rate,4081.58,,dropped_rpm_gt_4,corrupt rate/mi 9.29 > 4.0
+TR-011671,posted_rate,1872.01,,dropped_rpm_gt_4,corrupt rate/mi 8.47 > 4.0
+TR-011714,posted_rate,12454.19,,dropped_rpm_gt_4,corrupt rate/mi 10.82 > 4.0
+TR-011921,posted_rate,1472.66,,dropped_rpm_gt_4,corrupt rate/mi 9.73 > 4.0
+TR-011935,posted_rate,7177.73,,dropped_rpm_gt_4,corrupt rate/mi 7.34 > 4.0
+TR-012185,posted_rate,25533.0,,dropped_rpm_gt_4,corrupt rate/mi 9.02 > 4.0
+TR-012214,posted_rate,4946.86,,dropped_rpm_gt_4,corrupt rate/mi 6.38 > 4.0
+TR-012268,posted_rate,2855.19,,dropped_rpm_gt_4,corrupt rate/mi 6.12 > 4.0
+TR-013064,posted_rate,8549.6,,dropped_rpm_gt_4,corrupt rate/mi 8.22 > 4.0
+TR-013419,posted_rate,5689.54,,dropped_rpm_gt_4,corrupt rate/mi 8.00 > 4.0
+TR-013512,posted_rate,6621.13,,dropped_rpm_gt_4,corrupt rate/mi 8.81 > 4.0
+TR-013848,posted_rate,16386.16,,dropped_rpm_gt_4,corrupt rate/mi 5.24 > 4.0
+TR-014084,posted_rate,4285.27,,dropped_rpm_gt_4,corrupt rate/mi 10.07 > 4.0
+TR-014113,posted_rate,6302.61,,dropped_rpm_gt_4,corrupt rate/mi 4.32 > 4.0
+TR-014177,posted_rate,8401.52,,dropped_rpm_gt_4,corrupt rate/mi 7.25 > 4.0
+TR-014315,posted_rate,8631.33,,dropped_rpm_gt_4,corrupt rate/mi 9.35 > 4.0
+TR-014612,posted_rate,7648.0,,dropped_rpm_gt_4,corrupt rate/mi 8.21 > 4.0
+TR-014786,posted_rate,7106.91,,dropped_rpm_gt_4,corrupt rate/mi 11.50 > 4.0
+TR-015037,posted_rate,2524.43,,dropped_rpm_gt_4,corrupt rate/mi 5.74 > 4.0
+TR-015478,posted_rate,3839.88,,dropped_rpm_gt_4,corrupt rate/mi 7.07 > 4.0
+TR-015538,posted_rate,3271.83,,dropped_rpm_gt_4,corrupt rate/mi 7.10 > 4.0
+TR-015897,posted_rate,1441.44,,dropped_rpm_gt_4,corrupt rate/mi 8.26 > 4.0
+TR-015954,posted_rate,4874.66,,dropped_rpm_gt_4,corrupt rate/mi 7.22 > 4.0
+TR-016104,posted_rate,3678.14,,dropped_rpm_gt_4,corrupt rate/mi 11.24 > 4.0
+TR-016265,posted_rate,11408.87,,dropped_rpm_gt_4,corrupt rate/mi 6.66 > 4.0
+TR-016709,posted_rate,1179.06,,dropped_rpm_gt_4,corrupt rate/mi 9.46 > 4.0
+TR-017014,posted_rate,11311.81,,dropped_rpm_gt_4,corrupt rate/mi 7.81 > 4.0
+TR-017071,posted_rate,2609.34,,dropped_rpm_gt_4,corrupt rate/mi 12.95 > 4.0
+TR-017208,posted_rate,4002.84,,dropped_rpm_gt_4,corrupt rate/mi 5.11 > 4.0
+TR-017372,posted_rate,23662.71,,dropped_rpm_gt_4,corrupt rate/mi 8.52 > 4.0
+TR-017385,posted_rate,13847.57,,dropped_rpm_gt_4,corrupt rate/mi 6.87 > 4.0
+TR-017709,posted_rate,12750.46,,dropped_rpm_gt_4,corrupt rate/mi 6.55 > 4.0
+TR-017764,posted_rate,16841.6,,dropped_rpm_gt_4,corrupt rate/mi 7.34 > 4.0
+TR-017795,posted_rate,3600.02,,dropped_rpm_gt_4,corrupt rate/mi 6.10 > 4.0
+TR-017835,posted_rate,1663.0,,dropped_rpm_gt_4,corrupt rate/mi 9.27 > 4.0
+TR-017929,posted_rate,4004.08,,dropped_rpm_gt_4,corrupt rate/mi 7.11 > 4.0
+TR-017964,posted_rate,5404.31,,dropped_rpm_gt_4,corrupt rate/mi 11.26 > 4.0
+TR-018016,posted_rate,6489.53,,dropped_rpm_gt_4,corrupt rate/mi 7.63 > 4.0
+TR-018109,posted_rate,6602.57,,dropped_rpm_gt_4,corrupt rate/mi 10.65 > 4.0
+TR-018271,posted_rate,8708.21,,dropped_rpm_gt_4,corrupt rate/mi 4.77 > 4.0
+TR-018418,posted_rate,14934.48,,dropped_rpm_gt_4,corrupt rate/mi 4.80 > 4.0
+TR-018570,posted_rate,1972.95,,dropped_rpm_gt_4,corrupt rate/mi 6.66 > 4.0
+TR-018740,posted_rate,7777.29,,dropped_rpm_gt_4,corrupt rate/mi 9.33 > 4.0
+TR-018907,posted_rate,1220.72,,dropped_rpm_gt_4,corrupt rate/mi 8.54 > 4.0
+TR-019091,posted_rate,9161.37,,dropped_rpm_gt_4,corrupt rate/mi 6.67 > 4.0
+TR-019517,posted_rate,16229.57,,dropped_rpm_gt_4,corrupt rate/mi 8.03 > 4.0
+TR-019914,posted_rate,4972.59,,dropped_rpm_gt_4,corrupt rate/mi 7.12 > 4.0
+TR-020246,posted_rate,17772.53,,dropped_rpm_gt_4,corrupt rate/mi 8.25 > 4.0
+TR-020882,posted_rate,12906.22,,dropped_rpm_gt_4,corrupt rate/mi 6.44 > 4.0
+TR-020883,posted_rate,14561.21,,dropped_rpm_gt_4,corrupt rate/mi 7.79 > 4.0
+TR-021056,posted_rate,9350.63,,dropped_rpm_gt_4,corrupt rate/mi 11.16 > 4.0
+TR-021071,posted_rate,4610.02,,dropped_rpm_gt_4,corrupt rate/mi 5.46 > 4.0
+TR-021084,posted_rate,12569.71,,dropped_rpm_gt_4,corrupt rate/mi 8.06 > 4.0
+TR-021543,posted_rate,5733.17,,dropped_rpm_gt_4,corrupt rate/mi 9.91 > 4.0
+TR-021610,posted_rate,14079.19,,dropped_rpm_gt_4,corrupt rate/mi 9.91 > 4.0
+TR-021703,posted_rate,11708.49,,dropped_rpm_gt_4,corrupt rate/mi 10.17 > 4.0
+TR-021796,posted_rate,1794.15,,dropped_rpm_gt_4,corrupt rate/mi 8.39 > 4.0
+TR-021903,posted_rate,7010.39,,dropped_rpm_gt_4,corrupt rate/mi 7.57 > 4.0
+TR-021951,posted_rate,13863.47,,dropped_rpm_gt_4,corrupt rate/mi 7.49 > 4.0
+TR-021969,posted_rate,3220.66,,dropped_rpm_gt_4,corrupt rate/mi 12.65 > 4.0
+TR-022255,posted_rate,4445.23,,dropped_rpm_gt_4,corrupt rate/mi 14.13 > 4.0
+TR-022474,posted_rate,5280.41,,dropped_rpm_gt_4,corrupt rate/mi 7.48 > 4.0
+TR-022499,posted_rate,4613.61,,dropped_rpm_gt_4,corrupt rate/mi 11.29 > 4.0
+TR-022731,posted_rate,11895.25,,dropped_rpm_gt_4,corrupt rate/mi 11.42 > 4.0
+TR-023305,posted_rate,7683.65,,dropped_rpm_gt_4,corrupt rate/mi 7.17 > 4.0
+TR-023370,posted_rate,5308.96,,dropped_rpm_gt_4,corrupt rate/mi 12.87 > 4.0
+TR-023457,posted_rate,5965.1,,dropped_rpm_gt_4,corrupt rate/mi 10.87 > 4.0
+TR-023574,posted_rate,10045.86,,dropped_rpm_gt_4,corrupt rate/mi 8.21 > 4.0
+TR-023818,posted_rate,2526.52,,dropped_rpm_gt_4,corrupt rate/mi 11.57 > 4.0
+TR-023974,posted_rate,9379.48,,dropped_rpm_gt_4,corrupt rate/mi 8.38 > 4.0
+TR-024128,posted_rate,4621.66,,dropped_rpm_gt_4,corrupt rate/mi 5.66 > 4.0
+TR-024131,posted_rate,3631.52,,dropped_rpm_gt_4,corrupt rate/mi 10.89 > 4.0
+TR-024401,posted_rate,4802.35,,dropped_rpm_gt_4,corrupt rate/mi 5.47 > 4.0
+TR-024566,posted_rate,12403.35,,dropped_rpm_gt_4,corrupt rate/mi 9.81 > 4.0
+TR-024636,posted_rate,11729.5,,dropped_rpm_gt_4,corrupt rate/mi 5.71 > 4.0
+TR-024673,posted_rate,10705.58,,dropped_rpm_gt_4,corrupt rate/mi 5.28 > 4.0
+TR-024779,posted_rate,8198.5,,dropped_rpm_gt_4,corrupt rate/mi 9.43 > 4.0
+TR-024786,posted_rate,6362.14,,dropped_rpm_gt_4,corrupt rate/mi 7.63 > 4.0
+TR-024829,posted_rate,5664.56,,dropped_rpm_gt_4,corrupt rate/mi 7.47 > 4.0
+TR-025173,posted_rate,5812.47,,dropped_rpm_gt_4,corrupt rate/mi 7.21 > 4.0
+TR-025178,posted_rate,5505.06,,dropped_rpm_gt_4,corrupt rate/mi 5.80 > 4.0
+TR-025526,posted_rate,579.9,,dropped_rpm_gt_4,corrupt rate/mi 8.28 > 4.0
+TR-025655,posted_rate,11224.33,,dropped_rpm_gt_4,corrupt rate/mi 9.05 > 4.0
+TR-025800,posted_rate,4396.72,,dropped_rpm_gt_4,corrupt rate/mi 6.42 > 4.0
+TR-026011,posted_rate,13432.05,,dropped_rpm_gt_4,corrupt rate/mi 4.81 > 4.0
+TR-026202,posted_rate,10402.19,,dropped_rpm_gt_4,corrupt rate/mi 6.31 > 4.0
+TR-026236,posted_rate,23580.42,,dropped_rpm_gt_4,corrupt rate/mi 9.24 > 4.0
+TR-026437,posted_rate,6007.57,,dropped_rpm_gt_4,corrupt rate/mi 7.14 > 4.0
+TR-026643,posted_rate,11700.83,,dropped_rpm_gt_4,corrupt rate/mi 4.55 > 4.0
+TR-026810,posted_rate,6625.8,,dropped_rpm_gt_4,corrupt rate/mi 10.70 > 4.0
+TR-026947,posted_rate,11439.83,,dropped_rpm_gt_4,corrupt rate/mi 5.23 > 4.0
+TR-026991,posted_rate,9471.39,,dropped_rpm_gt_4,corrupt rate/mi 5.09 > 4.0
+TR-026995,posted_rate,9572.69,,dropped_rpm_gt_4,corrupt rate/mi 9.75 > 4.0
+TR-027320,posted_rate,7870.44,,dropped_rpm_gt_4,corrupt rate/mi 9.73 > 4.0
+TR-027381,posted_rate,10809.73,,dropped_rpm_gt_4,corrupt rate/mi 6.31 > 4.0
+TR-027388,posted_rate,14628.56,,dropped_rpm_gt_4,corrupt rate/mi 8.02 > 4.0
+TR-027510,posted_rate,5472.77,,dropped_rpm_gt_4,corrupt rate/mi 7.53 > 4.0
+TR-027615,posted_rate,13875.07,,dropped_rpm_gt_4,corrupt rate/mi 8.59 > 4.0
+TR-027813,posted_rate,2083.66,,dropped_rpm_gt_4,corrupt rate/mi 9.11 > 4.0
+TR-027836,posted_rate,12021.48,,dropped_rpm_gt_4,corrupt rate/mi 4.53 > 4.0
+TR-027970,posted_rate,7597.52,,dropped_rpm_gt_4,corrupt rate/mi 12.88 > 4.0
+TR-028013,posted_rate,7773.37,,dropped_rpm_gt_4,corrupt rate/mi 12.86 > 4.0
+TR-028216,posted_rate,9397.64,,dropped_rpm_gt_4,corrupt rate/mi 5.82 > 4.0
+TR-028220,posted_rate,22755.66,,dropped_rpm_gt_4,corrupt rate/mi 9.39 > 4.0
+TR-028544,posted_rate,9195.27,,dropped_rpm_gt_4,corrupt rate/mi 9.22 > 4.0
+TR-028598,posted_rate,11276.81,,dropped_rpm_gt_4,corrupt rate/mi 10.20 > 4.0
+TR-028700,posted_rate,15165.13,,dropped_rpm_gt_4,corrupt rate/mi 6.33 > 4.0
+TR-028750,posted_rate,4288.85,,dropped_rpm_gt_4,corrupt rate/mi 6.65 > 4.0
+TR-028780,posted_rate,10498.93,,dropped_rpm_gt_4,corrupt rate/mi 5.08 > 4.0
+TR-028814,posted_rate,10620.88,,dropped_rpm_gt_4,corrupt rate/mi 7.60 > 4.0
+TR-028825,posted_rate,14317.13,,dropped_rpm_gt_4,corrupt rate/mi 8.80 > 4.0
+TR-029089,posted_rate,2986.67,,dropped_rpm_gt_4,corrupt rate/mi 11.02 > 4.0
+TR-029268,posted_rate,5397.96,,dropped_rpm_gt_4,corrupt rate/mi 7.11 > 4.0
+TR-029278,posted_rate,7269.5,,dropped_rpm_gt_4,corrupt rate/mi 11.44 > 4.0
+TR-029286,posted_rate,13817.43,,dropped_rpm_gt_4,corrupt rate/mi 9.11 > 4.0
+TR-029645,posted_rate,5358.34,,dropped_rpm_gt_4,corrupt rate/mi 5.31 > 4.0
+TR-029664,posted_rate,11668.74,,dropped_rpm_gt_4,corrupt rate/mi 7.44 > 4.0
+TR-029790,posted_rate,4351.72,,dropped_rpm_gt_4,corrupt rate/mi 5.17 > 4.0
+TR-029888,posted_rate,3845.66,,dropped_rpm_gt_4,corrupt rate/mi 8.39 > 4.0
+TR-030247,posted_rate,9195.08,,dropped_rpm_gt_4,corrupt rate/mi 8.28 > 4.0
+TR-030282,posted_rate,1962.96,,dropped_rpm_gt_4,corrupt rate/mi 7.48 > 4.0
+TR-030511,posted_rate,1358.99,,dropped_rpm_gt_4,corrupt rate/mi 7.03 > 4.0
+TR-030750,posted_rate,4795.16,,dropped_rpm_gt_4,corrupt rate/mi 5.06 > 4.0
+TR-030892,posted_rate,3108.39,,dropped_rpm_gt_4,corrupt rate/mi 7.69 > 4.0
+TR-031131,posted_rate,5061.61,,dropped_rpm_gt_4,corrupt rate/mi 6.17 > 4.0
+TR-031202,posted_rate,9445.95,,dropped_rpm_gt_4,corrupt rate/mi 6.93 > 4.0
+TR-031260,posted_rate,19042.39,,dropped_rpm_gt_4,corrupt rate/mi 10.90 > 4.0
+TR-031303,posted_rate,4358.6,,dropped_rpm_gt_4,corrupt rate/mi 5.60 > 4.0
+TR-031333,posted_rate,5970.35,,dropped_rpm_gt_4,corrupt rate/mi 7.49 > 4.0
+TR-031461,posted_rate,10965.67,,dropped_rpm_gt_4,corrupt rate/mi 9.49 > 4.0
+TR-032085,posted_rate,7417.99,,dropped_rpm_gt_4,corrupt rate/mi 6.65 > 4.0
+TR-032353,posted_rate,16951.43,,dropped_rpm_gt_4,corrupt rate/mi 8.48 > 4.0
+TR-032460,posted_rate,12550.02,,dropped_rpm_gt_4,corrupt rate/mi 8.81 > 4.0
+TR-032678,posted_rate,13435.73,,dropped_rpm_gt_4,corrupt rate/mi 8.68 > 4.0
+TR-032679,posted_rate,10182.59,,dropped_rpm_gt_4,corrupt rate/mi 5.44 > 4.0
+TR-032869,posted_rate,3288.98,,dropped_rpm_gt_4,corrupt rate/mi 6.22 > 4.0
+TR-032878,posted_rate,8768.95,,dropped_rpm_gt_4,corrupt rate/mi 4.89 > 4.0
+TR-033039,posted_rate,7607.75,,dropped_rpm_gt_4,corrupt rate/mi 10.76 > 4.0
+TR-033075,posted_rate,17333.65,,dropped_rpm_gt_4,corrupt rate/mi 9.22 > 4.0
+TR-033087,posted_rate,11117.85,,dropped_rpm_gt_4,corrupt rate/mi 6.11 > 4.0
+TR-033233,posted_rate,9454.94,,dropped_rpm_gt_4,corrupt rate/mi 5.37 > 4.0
+TR-033274,posted_rate,11700.79,,dropped_rpm_gt_4,corrupt rate/mi 6.33 > 4.0
+TR-033305,posted_rate,6289.74,,dropped_rpm_gt_4,corrupt rate/mi 6.26 > 4.0
+TR-033312,posted_rate,11663.11,,dropped_rpm_gt_4,corrupt rate/mi 5.99 > 4.0
+TR-033647,posted_rate,3325.09,,dropped_rpm_gt_4,corrupt rate/mi 6.20 > 4.0
+TR-034288,posted_rate,9535.05,,dropped_rpm_gt_4,corrupt rate/mi 9.61 > 4.0
+TR-034374,posted_rate,7603.41,,dropped_rpm_gt_4,corrupt rate/mi 5.26 > 4.0
+TR-034474,posted_rate,7436.41,,dropped_rpm_gt_4,corrupt rate/mi 6.36 > 4.0
+TR-034584,posted_rate,18972.15,,dropped_rpm_gt_4,corrupt rate/mi 8.46 > 4.0
+TR-034654,posted_rate,5683.71,,dropped_rpm_gt_4,corrupt rate/mi 7.95 > 4.0
+TR-035023,posted_rate,3901.56,,dropped_rpm_gt_4,corrupt rate/mi 10.07 > 4.0
+TR-035197,posted_rate,5553.52,,dropped_rpm_gt_4,corrupt rate/mi 5.39 > 4.0
+TR-035209,posted_rate,3882.23,,dropped_rpm_gt_4,corrupt rate/mi 5.98 > 4.0
+TR-035298,posted_rate,4651.57,,dropped_rpm_gt_4,corrupt rate/mi 6.21 > 4.0
+TR-035372,posted_rate,6014.82,,dropped_rpm_gt_4,corrupt rate/mi 10.14 > 4.0
+TR-035469,posted_rate,17742.34,,dropped_rpm_gt_4,corrupt rate/mi 7.69 > 4.0
+TR-035524,posted_rate,12284.47,,dropped_rpm_gt_4,corrupt rate/mi 6.23 > 4.0
+TR-035579,posted_rate,822.99,,dropped_rpm_gt_4,corrupt rate/mi 7.39 > 4.0
+TR-035834,posted_rate,11797.79,,dropped_rpm_gt_4,corrupt rate/mi 8.52 > 4.0
+TR-035905,posted_rate,8904.72,,dropped_rpm_gt_4,corrupt rate/mi 8.22 > 4.0
+TR-035999,posted_rate,6767.41,,dropped_rpm_gt_4,corrupt rate/mi 8.78 > 4.0
+TR-036337,posted_rate,7005.3,,dropped_rpm_gt_4,corrupt rate/mi 7.35 > 4.0
+TR-036371,posted_rate,5474.99,,dropped_rpm_gt_4,corrupt rate/mi 10.11 > 4.0
+TR-036392,posted_rate,9127.43,,dropped_rpm_gt_4,corrupt rate/mi 7.13 > 4.0
+TR-036598,posted_rate,1233.19,,dropped_rpm_gt_4,corrupt rate/mi 8.67 > 4.0
+TR-036610,posted_rate,1386.42,,dropped_rpm_gt_4,corrupt rate/mi 14.09 > 4.0
+TR-036616,posted_rate,2104.27,,dropped_rpm_gt_4,corrupt rate/mi 7.11 > 4.0
+TR-036680,posted_rate,11839.2,,dropped_rpm_gt_4,corrupt rate/mi 6.53 > 4.0
+TR-036930,posted_rate,14362.88,,dropped_rpm_gt_4,corrupt rate/mi 7.58 > 4.0
+TR-037174,posted_rate,11981.0,,dropped_rpm_gt_4,corrupt rate/mi 9.03 > 4.0
+TR-037234,posted_rate,2662.69,,dropped_rpm_gt_4,corrupt rate/mi 9.72 > 4.0
+TR-037362,posted_rate,2437.64,,dropped_rpm_gt_4,corrupt rate/mi 6.00 > 4.0
+TR-037765,posted_rate,24294.98,,dropped_rpm_gt_4,corrupt rate/mi 8.64 > 4.0
+TR-037933,posted_rate,1497.36,,dropped_rpm_gt_4,corrupt rate/mi 6.67 > 4.0
+TR-037944,posted_rate,4845.77,,dropped_rpm_gt_4,corrupt rate/mi 4.95 > 4.0
+TR-037963,posted_rate,13409.18,,dropped_rpm_gt_4,corrupt rate/mi 5.86 > 4.0
+TR-038045,posted_rate,6964.45,,dropped_rpm_gt_4,corrupt rate/mi 5.74 > 4.0
+TR-038460,posted_rate,7384.72,,dropped_rpm_gt_4,corrupt rate/mi 5.46 > 4.0
+TR-038772,posted_rate,11377.49,,dropped_rpm_gt_4,corrupt rate/mi 7.37 > 4.0
+TR-038838,posted_rate,4931.28,,dropped_rpm_gt_4,corrupt rate/mi 5.75 > 4.0
+TR-039292,posted_rate,6295.71,,dropped_rpm_gt_4,corrupt rate/mi 5.81 > 4.0
+TR-039363,posted_rate,11684.7,,dropped_rpm_gt_4,corrupt rate/mi 7.91 > 4.0
+TR-039368,posted_rate,9250.6,,dropped_rpm_gt_4,corrupt rate/mi 8.38 > 4.0
+TR-039439,posted_rate,7773.89,,dropped_rpm_gt_4,corrupt rate/mi 6.02 > 4.0
+TR-039460,posted_rate,10528.39,,dropped_rpm_gt_4,corrupt rate/mi 4.75 > 4.0
+TR-039480,posted_rate,8354.94,,dropped_rpm_gt_4,corrupt rate/mi 10.07 > 4.0
+TR-039514,posted_rate,3509.58,,dropped_rpm_gt_4,corrupt rate/mi 5.92 > 4.0
+TR-039612,posted_rate,2021.98,,dropped_rpm_gt_4,corrupt rate/mi 6.99 > 4.0
+TR-039909,posted_rate,5795.79,,dropped_rpm_gt_4,corrupt rate/mi 6.91 > 4.0
+TR-040046,posted_rate,3348.83,,dropped_rpm_gt_4,corrupt rate/mi 4.87 > 4.0
+TR-040060,posted_rate,3869.45,,dropped_rpm_gt_4,corrupt rate/mi 11.83 > 4.0
+TR-040080,posted_rate,9993.31,,dropped_rpm_gt_4,corrupt rate/mi 4.88 > 4.0
+TR-040097,posted_rate,20132.37,,dropped_rpm_gt_4,corrupt rate/mi 11.44 > 4.0
+TR-040159,posted_rate,12240.81,,dropped_rpm_gt_4,corrupt rate/mi 6.27 > 4.0
+TR-040172,posted_rate,20361.89,,dropped_rpm_gt_4,corrupt rate/mi 8.92 > 4.0
+TR-040323,posted_rate,14949.25,,dropped_rpm_gt_4,corrupt rate/mi 9.12 > 4.0
+TR-040620,posted_rate,3043.83,,dropped_rpm_gt_4,corrupt rate/mi 7.55 > 4.0
+TR-040679,posted_rate,4277.4,,dropped_rpm_gt_4,corrupt rate/mi 7.43 > 4.0
+TR-040724,posted_rate,3515.75,,dropped_rpm_gt_4,corrupt rate/mi 10.61 > 4.0
+TR-041089,posted_rate,3848.82,,dropped_rpm_gt_4,corrupt rate/mi 10.84 > 4.0
+TR-042150,posted_rate,13026.22,,dropped_rpm_gt_4,corrupt rate/mi 9.20 > 4.0
+TR-042354,posted_rate,3286.31,,dropped_rpm_gt_4,corrupt rate/mi 9.04 > 4.0
+TR-042438,posted_rate,7197.15,,dropped_rpm_gt_4,corrupt rate/mi 4.98 > 4.0
+TR-042453,posted_rate,5949.01,,dropped_rpm_gt_4,corrupt rate/mi 7.08 > 4.0
+TR-042646,posted_rate,13420.59,,dropped_rpm_gt_4,corrupt rate/mi 4.22 > 4.0
+TR-042736,posted_rate,12797.54,,dropped_rpm_gt_4,corrupt rate/mi 6.59 > 4.0
+TR-042882,posted_rate,13503.63,,dropped_rpm_gt_4,corrupt rate/mi 9.25 > 4.0
+TR-042992,posted_rate,10119.16,,dropped_rpm_gt_4,corrupt rate/mi 6.07 > 4.0
+TR-043069,posted_rate,2610.3,,dropped_rpm_gt_4,corrupt rate/mi 8.54 > 4.0
+TR-043077,posted_rate,2522.62,,dropped_rpm_gt_4,corrupt rate/mi 5.78 > 4.0
+TR-043102,posted_rate,7443.31,,dropped_rpm_gt_4,corrupt rate/mi 8.51 > 4.0
+TR-043131,posted_rate,4000.2,,dropped_rpm_gt_4,corrupt rate/mi 7.04 > 4.0
+TR-043185,posted_rate,6477.13,,dropped_rpm_gt_4,corrupt rate/mi 11.81 > 4.0
+TR-043303,posted_rate,13894.55,,dropped_rpm_gt_4,corrupt rate/mi 6.67 > 4.0
+TR-043385,posted_rate,11696.44,,dropped_rpm_gt_4,corrupt rate/mi 9.85 > 4.0
+TR-043540,posted_rate,17514.11,,dropped_rpm_gt_4,corrupt rate/mi 9.25 > 4.0
+TR-043643,posted_rate,8236.26,,dropped_rpm_gt_4,corrupt rate/mi 8.36 > 4.0
+TR-043727,posted_rate,8592.93,,dropped_rpm_gt_4,corrupt rate/mi 4.06 > 4.0
+TR-043887,posted_rate,11052.72,,dropped_rpm_gt_4,corrupt rate/mi 8.20 > 4.0
+TR-043917,posted_rate,4646.65,,dropped_rpm_gt_4,corrupt rate/mi 10.95 > 4.0
+TR-044162,posted_rate,8425.34,,dropped_rpm_gt_4,corrupt rate/mi 7.08 > 4.0
+TR-044268,posted_rate,14425.42,,dropped_rpm_gt_4,corrupt rate/mi 5.79 > 4.0
+TR-044287,posted_rate,4729.66,,dropped_rpm_gt_4,corrupt rate/mi 5.01 > 4.0
+TR-044345,posted_rate,10566.25,,dropped_rpm_gt_4,corrupt rate/mi 10.16 > 4.0
+TR-044414,posted_rate,2281.75,,dropped_rpm_gt_4,corrupt rate/mi 9.41 > 4.0
+TR-044423,posted_rate,4747.88,,dropped_rpm_gt_4,corrupt rate/mi 6.99 > 4.0
+TR-044503,posted_rate,5511.27,,dropped_rpm_gt_4,corrupt rate/mi 8.48 > 4.0
+TR-044524,posted_rate,2940.49,,dropped_rpm_gt_4,corrupt rate/mi 9.49 > 4.0
+TR-044614,posted_rate,2094.59,,dropped_rpm_gt_4,corrupt rate/mi 6.81 > 4.0
+TR-045024,posted_rate,3362.18,,dropped_rpm_gt_4,corrupt rate/mi 7.76 > 4.0
+TR-045174,posted_rate,7004.3,,dropped_rpm_gt_4,corrupt rate/mi 8.42 > 4.0
+TR-045286,posted_rate,9208.2,,dropped_rpm_gt_4,corrupt rate/mi 5.79 > 4.0
+TR-045419,posted_rate,4350.23,,dropped_rpm_gt_4,corrupt rate/mi 7.68 > 4.0
+TR-045484,posted_rate,1971.21,,dropped_rpm_gt_4,corrupt rate/mi 12.82 > 4.0
+TR-045774,posted_rate,2389.43,,dropped_rpm_gt_4,corrupt rate/mi 5.12 > 4.0
+TR-045820,posted_rate,9522.01,,dropped_rpm_gt_4,corrupt rate/mi 10.13 > 4.0
+TR-045988,posted_rate,5308.55,,dropped_rpm_gt_4,corrupt rate/mi 6.38 > 4.0
+TR-046214,posted_rate,17893.17,,dropped_rpm_gt_4,corrupt rate/mi 8.84 > 4.0
+TR-046367,posted_rate,14403.14,,dropped_rpm_gt_4,corrupt rate/mi 6.40 > 4.0
+TR-046426,posted_rate,2970.76,,dropped_rpm_gt_4,corrupt rate/mi 7.11 > 4.0
+TR-046517,posted_rate,14784.38,,dropped_rpm_gt_4,corrupt rate/mi 8.78 > 4.0
+TR-046583,posted_rate,4892.72,,dropped_rpm_gt_4,corrupt rate/mi 7.58 > 4.0
+TR-046614,posted_rate,7151.41,,dropped_rpm_gt_4,corrupt rate/mi 6.89 > 4.0
+TR-046668,posted_rate,9305.14,,dropped_rpm_gt_4,corrupt rate/mi 5.66 > 4.0
+TR-046731,posted_rate,4635.85,,dropped_rpm_gt_4,corrupt rate/mi 9.67 > 4.0
+TR-047299,posted_rate,19110.3,,dropped_rpm_gt_4,corrupt rate/mi 6.41 > 4.0
+TR-047537,posted_rate,15003.55,,dropped_rpm_gt_4,corrupt rate/mi 5.39 > 4.0
+TR-047587,posted_rate,11596.28,,dropped_rpm_gt_4,corrupt rate/mi 8.38 > 4.0
+TR-047662,posted_rate,8276.0,,dropped_rpm_gt_4,corrupt rate/mi 6.56 > 4.0
+TR-047821,posted_rate,9939.89,,dropped_rpm_gt_4,corrupt rate/mi 5.77 > 4.0
+TR-047993,posted_rate,5561.19,,dropped_rpm_gt_4,corrupt rate/mi 12.17 > 4.0
